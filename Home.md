@@ -7,7 +7,7 @@ Welcome to the astroplan wiki!
 * obsplan example by Eric Jeschke [IPython demo notebook](http://nbviewer.ipython.org/gist/ejeschke/bcf734bdfc599fb69445), [repo](https://github.com/ejeschke/obsplan)
 * [Astropy coordinates docs: observation planning example](http://astropy.readthedocs.org/en/latest/coordinates/observing-example.html)
 * [Examples of HESS observation planning classes / plots by Karl Kosack (non-public)](https://github.com/gammasky/hess_obs_schedule_example)
-* TODO: link to PyAstro15 discussion summaries.
+* [PyAstro15 discussion from Monday](https://docs.google.com/document/d/1Vv1AVOHw0XkpsAICb70b7YSkTKur3Rf5V4_QiEZRn4w/edit?usp=sharing)
 
 Other packages we could use (at least initially)
 * [pyephem](http://rhodesmill.org/pyephem/)
