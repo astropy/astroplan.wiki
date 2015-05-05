@@ -8,6 +8,8 @@ Welcome to the astroplan wiki!
 * [Astropy coordinates docs: observation planning example](http://astropy.readthedocs.org/en/latest/coordinates/observing-example.html)
 * [Examples of HESS observation planning classes / plots by Karl Kosack (non-public)](https://github.com/gammasky/hess_obs_schedule_example)
 * [PyAstro15 discussion from Monday](https://docs.google.com/document/d/1Vv1AVOHw0XkpsAICb70b7YSkTKur3Rf5V4_QiEZRn4w/edit?usp=sharing)
+* [Meeting Notes:]
+[May 5, 2015](https://docs.google.com/document/d/1Oq-MTNsSzPZMpp2PckL4eaXIvXjgYvkFoVSrV_SQAVM/edit?usp=sharing)
 
 Other packages we could use (at least initially)
 * [pyephem](http://rhodesmill.org/pyephem/)
