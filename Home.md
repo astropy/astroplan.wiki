@@ -14,3 +14,4 @@ Welcome to the astroplan wiki!
 Other packages we could use (at least initially)
 * [pyephem](http://rhodesmill.org/pyephem/)
 * [skyfield](http://rhodesmill.org/skyfield/)
+* [transitephem](https://github.com/bmorris3/transitephem)
