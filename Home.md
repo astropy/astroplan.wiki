@@ -5,6 +5,7 @@ Welcome to the astroplan wiki!
 * [GSoC 2015 proposal by Jazmin Berlanga Medina](https://github.com/astropy/astropy/wiki/GSoC-2015-Application:-%22Astropy:-Observation-Planning-and-Scheduling-Toolbox%22)
 * [GSoC 2015 proposal by Brett Morris](https://github.com/astropy/astropy/wiki/GSoC-2015-Application-Brett-Morris:-Develop-an-affiliated-package-for-observation-planning-scheduling)
 * obsplan example by Eric Jeschke [IPython demo notebook](http://nbviewer.ipython.org/gist/ejeschke/bcf734bdfc599fb69445), [repo](https://github.com/ejeschke/obsplan)
+* [`astroplan` API discussion pull request](https://github.com/astroplanners/astroplan/pull/4)
 * [Astropy coordinates docs: observation planning example](http://astropy.readthedocs.org/en/latest/coordinates/observing-example.html)
 * [Examples of HESS observation planning classes / plots by Karl Kosack (non-public)](https://github.com/gammasky/hess_obs_schedule_example)
 * [PyAstro15 discussion from Monday](https://docs.google.com/document/d/1Vv1AVOHw0XkpsAICb70b7YSkTKur3Rf5V4_QiEZRn4w/edit?usp=sharing)
