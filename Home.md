@@ -21,4 +21,4 @@ Other packages we could use (at least initially)
 
 Other resources
 * [Observer](http://www.ucolick.org/~magee/observer/)
-* [ESO's list of observing planning tools](http://www.eso.org/sci/observing/tools/ephemerides.html)
+* [ESO's list of observation planning tools](http://www.eso.org/sci/observing/tools/ephemerides.html)
