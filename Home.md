@@ -18,4 +18,7 @@ Other packages we could use (at least initially)
 * [transitephem](https://github.com/bmorris3/transitephem)
 * [jplephem](https://pypi.python.org/pypi/jplephem)
 * [astroquery](https://astroquery.readthedocs.org/en/latest/)
+
+Other resources
 * [Observer](http://www.ucolick.org/~magee/observer/)
+* [ESO's list of observing planning tools](http://www.eso.org/sci/observing/tools/ephemerides.html)
