@@ -11,6 +11,7 @@ Welcome to the astroplan wiki!
 * [PyAstro15 discussion from Monday](https://docs.google.com/document/d/1Vv1AVOHw0XkpsAICb70b7YSkTKur3Rf5V4_QiEZRn4w/edit?usp=sharing)
 * [Meeting Notes:]
 [May 5, 2015](https://docs.google.com/document/d/1Oq-MTNsSzPZMpp2PckL4eaXIvXjgYvkFoVSrV_SQAVM/edit?usp=sharing) | [May 19, 2015](https://docs.google.com/document/d/1HzXfjHt_HFf5YJObfotkBfXaG7dxvhzdYvZYktuU1UA/edit?usp=sharing)
+[June 2, 2015](https://docs.google.com/document/d/1q5DKYmd1dFQM_PmbAzDiwRWj7fwCLQRcEfgNnQ4LYsc/edit?usp=sharing)
 
 Other packages we could use (at least initially)
 * [pyephem](http://rhodesmill.org/pyephem/)
