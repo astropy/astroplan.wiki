@@ -2,6 +2,16 @@
 
 ## Jazmin BM
 
+[Observation exercise with Skyfield](https://gist.github.com/jberlanga/543afee14f09443f0941). 
+
+This use case is for the casual or amateur astronomer, who is simply interested in where certain objects will be in the sky (alt/az)  over the course of the night.  
+
+### Inputs
+* Lists of target names and RA/Dec if applicable.
+* Local start/end times (assumes that user wants positions updated once an hour).
+
+### Outputs
+
 ## Christoph D
 
 ## Eric J
