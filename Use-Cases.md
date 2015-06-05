@@ -8,8 +8,6 @@
 
 ## Brett M
 
-## Adrian P-W
-
 ## Erik T: Single-object/long-slit spectroscopy
 
 ### Inputs
@@ -26,3 +24,23 @@
 * Bonus for getting them to be observed such that their sky PA is as close as possible to the parallactic angle.  
 * Extra bonus points if slew time from target-to-target is minimized.
 * Ideally, could be re-calculated on the fly during the night to adapt for changing conditions.
+
+## Adrian P-W: Single-object/long-slit spectroscopy of RR Lyrae stars
+
+This is very similar to Erik T.'s, with the added annoyance that the stars are pulsating:
+
+### Inputs
+* A list of targets that need to be observed one at a time.  
+* A particular exposure time (might be different for each target) - can be interpreted as a *minimum* time, allowing for longer observations if it makes sense.
+* Minimum useful observable airmass
+* Time of maximum amplitude and period for each source
+* A range of allowed phases to observe any given star (e.g., 0.1-0.8)
+* Observatory parameters (minimum altitude, location, time, etc.)
+* A particular date (or multiple dates) for the observing run.
+* A catalog of RV standard stars, and the number of RV standards that I would like to observe
+
+### Outputs/Optimizations
+* Order and time of observation for each target.
+* Should be at the lowest airmass possible. 
+* Extra bonus points if slew time from target-to-target is minimized.
+* RV standards should be spread out over the night and should be close to other targets.
