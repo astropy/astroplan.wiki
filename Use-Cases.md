@@ -1,6 +1,6 @@
 # Astroplanning use cases
 
-## Jazmin BM
+## Jazmin BM: Simple Alt/Az for casual user
 
 [Observation exercise with Skyfield](https://gist.github.com/jberlanga/543afee14f09443f0941). 
 
