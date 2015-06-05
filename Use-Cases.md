@@ -12,7 +12,8 @@ This use case is for the casual or amateur astronomer, who is simply interested 
 * Local start/end times (assumes that user wants positions updated once an hour).
 
 ### Outputs
-* 
+* Alt/az coordinates during time window for each object.
+* Would be nice to have: skychart showing path of objects over course of night.
 
 ## Christoph D
 
