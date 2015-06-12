@@ -19,7 +19,14 @@ This use case is for the casual or amateur astronomer, who is simply interested 
 
 ## Eric J
 
-## Brett M
+## Brett M: Long-slit differential spectrophotometry
+
+### Inputs (similar to Erik and Adrian but): 
+* A particular sky PA that fits two (or more) stars in a long slit
+* Accepts ephemerides for transiting planets including an epoch, period and transit duration
+
+### Outputs/Optimizations
+* Extra bonus points if instrument delta rotator angle can be tracked/limited (if I stay on this star for 6 hours, how far has my instrument rotated?)
 
 ## Erik T: Single-object/long-slit spectroscopy
 
