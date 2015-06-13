@@ -17,7 +17,20 @@ This use case is for the casual or amateur astronomer, who is simply interested 
 
 ## Christoph D
 
-## Eric J
+## Eric J: Queue Observing for a single optical/IR telescope
+
+### Inputs
+* targets--large arrays of targets, culled from observation blocks of dozens to low hundreds of proposals
+* times for nights spanning a semester, scheduling all nights--only one target will be observed at a time, and targets may be repeated
+* Each OB also specifies an exposure time, PA, minimum acceptable air mass, target-moon separation (in deg), moon phase, (other constraints such as seeing, sky transparency, filter, etc. are also present, but assumed checked by added constraints objects)
+* Observatory parameters
+
+### Outputs/Optimizations
+* Target positions in az/el at the checked times, along with additional info such as parallactic angle, separation from moon
+* Assume scheduling is customized, built on top of constraints checks
+* Scheduling main goal is to complete observation of top-ranked programs, secondarily to maximize the efficiency of observation by minimizing excessive filter exchanges, long slews
+* (Like Brett) Super extra bonus points if instrument rotator angle can be tracked/limited *and* also dome rotation +/- deg
+* Desirable: plots and charts of target vs. airmass/moon altitude, slew map
 
 ## Brett M: Long-slit differential spectrophotometry
 
